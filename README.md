@@ -1,28 +1,23 @@
-# Pleximus AI Agent
+# 🤖 Pleximus AI Agent
 
-Pleximus is a Python-based AI agent powered by the Google Gemini API.
+Pleximus is a Python-based AI agent powered by the **Google Gemini API**. It understands natural-language user requests and intelligently selects the appropriate tool to complete the task.
 
-## Features
+The agent combines Gemini's language understanding with custom Python tools for **calculation, weather information, text processing, and unit conversion**.
 
-- Calculator
-- Weather information
-- Text utility
-- Unit conversion
-- Gemini-powered natural language responses
-- AI tool/function calling
+---
 
-## Technologies Used
+## 🚀 Features
 
-- Python
-- Google Gemini API
-- Google GenAI SDK
+Pleximus currently supports the following capabilities:
 
-## Project Structure
+### 🧮 Calculator
+Performs mathematical calculations from natural-language requests.
 
-```text
-Pleximus-Project/
-├── main.py
-├── tools.py
-├── requirements.txt
-├── .gitignore
-└── README.md
+**Example:**
+
+User: What is 25 multiplied by 18?
+
+Tool selected: calculator
+Tool result: 450
+
+Gemini: 25 multiplied by 18 is 450.
